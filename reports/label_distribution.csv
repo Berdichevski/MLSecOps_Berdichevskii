@@ -1,0 +1,10 @@
+label_name,count
+benign,52956
+sql_injection,1994
+path_traversal,1516
+scanner_probe,383
+template_injection,328
+code_injection,326
+xss,122
+file_inclusion,23
+command_injection,14
