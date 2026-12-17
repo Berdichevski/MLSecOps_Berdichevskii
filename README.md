@@ -1,3 +1,9 @@
+# Классификация HTTP-событий
+
+Модель на Python классифицирует HTTP-события по слабой разметке. Сервис на FastAPI принимает события и возвращает предсказанные классы.
+
+Ход эксперимента описан в [отчёте](reports/experiment_summary.md). Численные результаты лежат в [metrics.json](reports/metrics.json), примеры предсказаний в [sample_predictions.csv](reports/sample_predictions.csv).
+
 ## Быстрый старт
 
 ```bash
